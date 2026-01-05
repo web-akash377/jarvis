@@ -1,0 +1,97 @@
+#-*- mode: git-ignore -*-
+#
+# A collection of .gitignore templates for various JetBrains products.
+#
+# For more information about ignoring files, see the following links:
+#
+# Documentation: https://git-scm.com/docs/gitignore
+#                https://www.jetbrains.com/help/idea/ignoring-files.html
+#
+# Related projects: https://github.com/github/gitignore
+#
+
+# User-specific stuff:
+.idea/shelf/
+.idea/workspace.xml
+.idea/project-mappings.xml
+.idea/libraries/
+.idea/.idea.iml
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/misc.xml
+.idea/vcs.xml
+.idea/dbnavigator.xml
+.idea/dataSources.local.xml
+.idea/dataSources.xml
+.idea/dataSources/
+.idea/google-java-format.xml
+.idea/uiDesigner.xml
+.idea/gradle.xml
+.idea/copyright/profiles_settings.xml
+.idea/dictionaries/
+.idea/encodings.xml
+
+# User-specific files created by the NetBeans Connector plugin:
+nbproject/private/
+
+# Local Maven repository dependencies, for projects that use the dependency-management-maven-plugin:
+.idea/libraries/Maven__*
+
+# Rider - https://www.jetbrains.com/rider/
+/bin/
+/obj/
+.vs/
+.idea/config/
+
+# Rider / Unity specific:
+.idea/.idea.ProjectName/
+.idea/.idea.rider.ProjectName/
+.idea/.idea.SolutionName/
+.idea/.idea.rider.SolutionName/
+
+# User-specific files created by the Meteor plugin:
+.idea/meteorSettings.xml
+
+# Built-in web server files:
+.idea/webServers.xml
+
+# Sensitive information:
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+secrets.yml
+secrets.json
+*.pem
+*.key
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node modules
+node_modules
+.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# IDE files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Generated files
+dist
+build
+coverage
