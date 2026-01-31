@@ -1,0 +1,9 @@
+{
+  "name": "jarvis",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "echo \"No tests defined\" && exit 0",
+    "lint": "echo \"No linting defined\" && exit 0",
+    "format": "echo \"No formatting defined\" && exit 0"
+  }
+}
