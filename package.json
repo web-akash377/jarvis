@@ -1,0 +1,10 @@
+{
+  "name": "jarvis",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "echo \"Warning: no tests specified\" && exit 0",
+    "lint": "echo \"Warning: no linting specified\" && exit 0",
+    "format": "echo \"Warning: no formatting specified\" && exit 0",
+    "security:audit": "pnpm audit"
+  }
+}
