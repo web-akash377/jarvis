@@ -1,0 +1,10 @@
+{
+  "name": "jarvis",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "exit 0",
+    "lint": "exit 0",
+    "format": "exit 0",
+    "security:audit": "pnpm audit"
+  }
+}
