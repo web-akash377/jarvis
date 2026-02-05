@@ -1,0 +1,17 @@
+{
+  "name": "jarvis",
+  "version": "1.0.0",
+  "description": "Jarvis - Secure application",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "security:audit": "pnpm audit"
+  },
+  "devDependencies": {
+    "vitest": "latest",
+    "eslint": "latest",
+    "prettier": "latest"
+  }
+}
